@@ -16,7 +16,7 @@ import Unauthorized from "./components/Unauthorized";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/PanelX">
       <Routes>
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />

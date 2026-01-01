@@ -2,7 +2,7 @@
   "name": "react3",
   "version": "0.1.0",
   "private": true,
-  "homepage": "http://alaa_abdullah244.github.io/PanelX",
+  "homepage": "http://AlaaAbdullah244.github.io/PanelX",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.8.0",
